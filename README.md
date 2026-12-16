@@ -14,7 +14,7 @@
 
 ## What I Build & Lead
 
-- **Derivative Path** *(Software Engineer · Remote, NY · Jul 2023 – Present)* — Core engineer on the CAAR team building **General Ledger, Hedge Accounting, and Fiscal Calendar** modules for DerivativeEDGE, a US financial platform managing billions in notional value (`.NET 8`, `ASP.NET Core`, `CQRS`, `Clean Architecture`, `SQL Server`, `Angular`, `Azure DevOps`).
+- **Derivative Path** *(Software Engineer · Remote, NY · Jul 2023 – Present)* — Core engineer building **General Ledger, Hedge Accounting, and Fiscal Calendar** modules for DerivativeEDGE, a US financial platform managing billions in notional value (`.NET 8`, `ASP.NET Core`, `CQRS`, `Clean Architecture`, `SQL Server`, `Angular`, `Azure DevOps`).
 - **T-Systems do Brasil / Mercedes-Benz** *(Principal & Senior .NET Developer · 2018 – 2021, 2023)* — Technical lead modernizing **SGP Eletrônica** (ECU mapping & parameterization for Mercedes-Benz trucks and buses) onto `ASP.NET Core`, `Blazor`, and `Microsoft Azure`; previously led factory and corporate `.NET Core` microservices (`T-Atendo`, `Multi Manager`, `T-Entrego`).
 - **KnowFully Learning Group** *(Software Engineer · Remote, PA · Jun 2021 – Feb 2023)* — Owned full-cycle delivery across Azure microservices, CQRS backends, and mobile for the ExamReview education platform, including a study CMS serving thousands of students via LMS and an RBAC Admin platform.
 - **XP Inc.** *(DevOps Engineer · Remote, Miami · Jan 2021 – Jun 2021)* — Maintained `.NET Core` microservices, Azure infrastructure, SAGA workflows, RabbitMQ queues, and Docker CI/CD pipelines powering Brazil–US international wire transfers.
