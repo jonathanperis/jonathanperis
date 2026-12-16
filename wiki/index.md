@@ -4,7 +4,7 @@ Welcome to the comprehensive wiki documenting Jonathan Peris's open-source work,
 
 ## Who Is Jonathan Peris?
 
-Software Engineer | .NET · C# · Azure | Backend Architecture (CQRS, DDD, Microservices) | Fintech. Based in **Itanhaem, SP, Brazil**, currently Software Engineer at **Derivative Path**. C# / .NET is the core. Rust, Go, and Python are languages he is actively exploring. Public side projects also span C, Bend 2, and TypeScript: a compiler front-end, games, an orbital simulator, and learning labs.
+Senior/Staff .NET Software Engineer · C# · ASP.NET Core · Azure · SQL Server | Backend Architecture (CQRS, DDD, Microservices) | US Fintech · AI-Assisted Engineering. Based in **Itanhaém, SP, Brazil** (Remote, US Overlap), currently Software Engineer at **Derivative Path**, with 7+ years in Senior/Principal .NET & Azure roles (12+ years C#/.NET). C# / .NET is the core; Rust, Go, and Python are languages he is actively exploring. Public side projects also span C, Bend 2, and TypeScript: a compiler front-end, games, an orbital simulator, and learning labs.
 
 The repos share a working habit: readable source, something you can run or repeat, and documentation beside the code.
 

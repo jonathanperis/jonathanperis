@@ -2,7 +2,7 @@
 
 ## Background
 
-Jonathan Peris is a software engineer from **Itanhaem, São Paulo, Brazil**, currently Software Engineer at **Derivative Path**. He has 12+ years of experience, with professional .NET development since May 2013. C# and .NET are his core; Rust, Go, and Python are languages he is actively exploring. Public side projects cover compilers, backend systems, games, simulations, and developer tooling.
+Jonathan Peris is a Senior/Staff .NET Software Engineer from **Itanhaém, São Paulo, Brazil**, currently Software Engineer at **Derivative Path**. He has 12+ years of experience in C#/.NET (with professional .NET development since May 2013 and 7+ years in Senior/Principal .NET & Azure roles). C# and .NET are his core; Rust, Go, and Python are languages he is actively exploring. Public side projects cover compilers, backend systems, games, simulations, and developer tooling.
 
 ## Engineering Philosophy
 
@@ -30,7 +30,6 @@ C# / .NET is the core stack. Side projects are learning by building. Rust, Go, a
 
 ## Personal Touches
 
-- **Bio quote**: *"A Vinganca nunca e plena, mata a alma e a envenena."* -- a classic line from **Seu Madruga** (Don Ramon) in the beloved Latin American TV show *Chaves* (El Chavo del Ocho), reflecting a sense of humor deeply rooted in Brazilian culture
 - **Portfolio easter egg**: Visit [jonathanperis.dev](https://jonathanperis.dev/) and enter the Konami Code to unlock a fake terminal with commands like `neofetch`, `sudo hire me`, and `git log`
 - **Currently open to opportunities** (hireable flag is on)
 
