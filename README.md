@@ -1,6 +1,5 @@
 [![Main Release](https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml/badge.svg)](https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml)
 [![CodeQL](https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml/badge.svg)](https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 # Jonathan Peris
 
@@ -65,5 +64,6 @@ Additional interactive C11/WebAssembly labs — **[solar-system-simulator](https
 ---
 
 <p align="center">
-  <sub>Itanhaém, SP, Brazil · Remote (US Overlap) · <a href="https://jonathanperis.dev/">jonathanperis.dev</a></sub>
+  <sub>Itanhaém, SP, Brazil · Remote (US Overlap) · <a href="https://jonathanperis.dev/">jonathanperis.dev</a></sub><br />
+  <sub>Workflows/automation: <a href="LICENSE">MIT</a> · Profile &amp; wiki content: <a href="CONTENT-LICENSE.md">All Rights Reserved</a></sub>
 </p>
