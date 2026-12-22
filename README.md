@@ -1,6 +1,3 @@
-[![Main Release](https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml/badge.svg)](https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml)
-[![CodeQL](https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml/badge.svg)](https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml)
-
 # Jonathan Peris
 
 **Senior/Staff .NET Software Engineer** · `C#` · `ASP.NET Core` · `Azure & AWS` · `SQL Server` · `CQRS, DDD, Microservices` · **US Fintech** · **AI-Assisted Engineering**
@@ -35,22 +32,22 @@
 
 ---
 
-## Flagship Open-Source Projects
+## Flagship Projects
 
 | Project | Engineering Value | Stack | Links |
 | --- | --- | --- | --- |
 | **[csharpc](https://github.com/jonathanperis/csharpc)** | C# front-end for LLVM lowering Roslyn's CFG to LLVM IR with a custom GC runtime; passes 100% of a 195-program conformance corpus with binaries 8–120× smaller than NativeAOT. | `C#` `Roslyn` `LLVM 18` | [Docs](https://jonathanperis.dev/csharpc/) · [Repo](https://github.com/jonathanperis/csharpc) |
 | **[cpnucleo](https://github.com/jonathanperis/cpnucleo)** | Full-stack .NET 10 architecture lab comparing FastEndpoints REST & gRPC, EF Core & Dapper on PostgreSQL, an OIDC PKCE identity provider, and OpenTelemetry. | `.NET 10` `gRPC` `PostgreSQL` | [Lab](https://jonathanperis.dev/cpnucleo/) · [Repo](https://github.com/jonathanperis/cpnucleo) |
 | **[blazor-mudblazor-starter](https://github.com/jonathanperis/blazor-mudblazor-starter)** | Local-first .NET 10 Blazor Server & MudBlazor starter covering state, forms, APIs, EF Core persistence, authentication, localization, and CSV workflows. | `.NET 10` `Blazor` `MudBlazor` | [Guide](https://jonathanperis.dev/blazor-mudblazor-starter/docs/) · [Repo](https://github.com/jonathanperis/blazor-mudblazor-starter) |
-| **[itaverso](https://github.com/jonathanperis/itaverso)** | Illustrated live isometric map of Itanhaém (2,332 tiles on Cloudflare R2) backed by an Axum/Tokio binary WebSocket server streaming live aircraft, AIS ships, weather, and tides. | `Rust` `Bevy/WASM` `Axum` | [Live](https://jonathanperis.dev/itaverso/) · [Repo](https://github.com/jonathanperis/itaverso) |
-| **[jonlib](https://github.com/jonathanperis/jonlib)** | Graphics and math libraries in Bend 2 targeting raylib 6.0 parity, verified via differential tests against pinned raylib. | `Bend 2` `Graphics` `Math` | [Repo](https://github.com/jonathanperis/jonlib) |
+| **[itaverso](https://jonathanperis.dev/itaverso/)** | Illustrated live isometric map of Itanhaém (2,332 tiles on Cloudflare R2) backed by an Axum/Tokio binary WebSocket server streaming live aircraft, AIS ships, weather, and tides. | `Rust` `Bevy/WASM` `Axum` | [Live](https://jonathanperis.dev/itaverso/) · *Private source* |
+| **[jonlib](https://github.com/jonathanperis/jonlib)** | Graphics and math libraries in Bend 2 targeting raylib 6.2 parity, verified via differential tests against pinned raylib. | `Bend 2` `Graphics` `Math` | [Repo](https://github.com/jonathanperis/jonlib) |
 
 Additional interactive C11/WebAssembly labs — **[solar-system-simulator](https://jonathanperis.dev/solar-system-simulator/)** and **[super-mango-editor](https://jonathanperis.dev/super-mango-editor/)** — are live at **[jonathanperis.dev](https://jonathanperis.dev/)**.
 
 ---
 
 <p align="center">
-  <b><a href="https://jonathanperis.dev/">Live demo →</a></b> | <b><a href="https://jonathanperis.dev/resume/">Resume →</a></b> | <b><a href="https://www.linkedin.com/in/jonathan-peris">LinkedIn →</a></b> | <b><a href="https://github.com/jonathanperis/jonathanperis/wiki">Documentation →</a></b> | <b><a href="mailto:jperis.silva@gmail.com">Email →</a></b>
+  <b><a href="https://jonathanperis.dev/">Portfolio →</a></b> | <b><a href="https://jonathanperis.dev/resume/">Resume →</a></b> | <b><a href="https://www.linkedin.com/in/jonathan-peris">LinkedIn →</a></b> | <b><a href="mailto:jperis.silva@gmail.com">Email →</a></b>
 </p>
 
 ---
@@ -65,5 +62,7 @@ Additional interactive C11/WebAssembly labs — **[solar-system-simulator](https
 
 <p align="center">
   <sub>Itanhaém, SP, Brazil · Remote (US Overlap) · <a href="https://jonathanperis.dev/">jonathanperis.dev</a></sub><br />
-  <sub>Workflows/automation: <a href="LICENSE">MIT</a> · Profile &amp; wiki content: <a href="CONTENT-LICENSE.md">All Rights Reserved</a></sub>
+  <sub>Workflows/automation: <a href="LICENSE">MIT</a> · Profile &amp; content: <a href="CONTENT-LICENSE.md">All Rights Reserved</a></sub><br /><br />
+  <a href="https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml"><img alt="Main Release" src="https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml/badge.svg" /></a>
+  <a href="https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml"><img alt="CodeQL" src="https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml/badge.svg" /></a>
 </p>
