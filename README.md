@@ -3,9 +3,9 @@
 
 # Jonathan Peris
 
-**Senior/Staff .NET Software Engineer** · `C#` · `ASP.NET Core` · `Azure` · `SQL Server` · `CQRS, DDD, Microservices` · **US Fintech** · **AI-Assisted Engineering**
+**Senior/Staff .NET Software Engineer** · `C#` · `ASP.NET Core` · `Azure & AWS` · `SQL Server` · `CQRS, DDD, Microservices` · **US Fintech** · **AI-Assisted Engineering**
 
-7+ years Senior/Principal .NET & Azure (12+ years C#/.NET) designing, building, and modernizing mission-critical backend and full-stack systems. Based in Itanhaém, SP, Brazil — working remotely with US engineering teams since 2021 (C1 English, Remote US Overlap).
+10+ years designing, building, and modernizing mission-critical backend and full-stack systems in C#/.NET, SQL Server, Microsoft Azure, and AWS. Based in Itanhaém, SP, Brazil — working remotely with US engineering teams since 2021 (C1 English, Remote US Overlap).
 
 **[Portfolio (jonathanperis.dev)](https://jonathanperis.dev/)** · **[Resume](https://jonathanperis.dev/resume/)** · **[Download CV (PDF)](https://jonathanperis.dev/cv_jonathan_peris.pdf)** · **[LinkedIn](https://www.linkedin.com/in/jonathan-peris)** · **[Email](mailto:jperis.silva@gmail.com)**
 
@@ -13,9 +13,9 @@
 
 ## What I Build & Lead
 
-- **Derivative Path** *(Software Engineer · Remote, NY · Jul 2023 – Present)* — Core engineer building **General Ledger, Hedge Accounting, and Fiscal Calendar** modules for DerivativeEDGE, a US financial platform managing billions in notional value (`.NET 8`, `ASP.NET Core`, `CQRS`, `Clean Architecture`, `SQL Server`, `Angular`, `Azure DevOps`).
+- **Derivative Path** *(Software Engineer · Remote, NY · Jul 2023 – Present)* — Core engineer building **General Ledger, Hedge Accounting, and Fiscal Calendar** modules for DerivativeEDGE, a US financial platform managing billions in notional value (`.NET 8`, `ASP.NET Core`, `AWS (SNS, SQS, RDS, CDK)`, `CQRS`, `Clean Architecture`, `SQL Server`, `Angular`, `Azure DevOps`).
 - **T-Systems do Brasil / Mercedes-Benz** *(Principal & Senior .NET Developer · 2018 – 2021, 2023)* — Technical lead modernizing **SGP Eletrônica** (ECU mapping & parameterization for Mercedes-Benz trucks and buses) onto `ASP.NET Core`, `Blazor`, and `Microsoft Azure`; previously led factory and corporate `.NET Core` microservices (`T-Atendo`, `Multi Manager`, `T-Entrego`).
-- **KnowFully Learning Group** *(Software Engineer · Remote, PA · Jun 2021 – Feb 2023)* — Owned full-cycle delivery across Azure microservices, CQRS backends, and mobile for the ExamReview education platform, including a study CMS serving thousands of students via LMS and an RBAC Admin platform.
+- **KnowFully Learning Group** *(Software Engineer · Remote, PA · Jun 2021 – Feb 2023)* — Owned full-cycle delivery across Azure microservices (`Azure Bicep` IaC), CQRS backends, and mobile for the ExamReview education platform, including a study CMS serving thousands of students via LMS and an RBAC Admin platform.
 - **XP Inc.** *(DevOps Engineer · Remote, Miami · Jan 2021 – Jun 2021)* — Maintained `.NET Core` microservices, Azure infrastructure, SAGA workflows, RabbitMQ queues, and Docker CI/CD pipelines powering Brazil–US international wire transfers.
 - **Earlier .NET Foundation** *(2013 – 2018)* — Delivered enterprise `.NET` and `SQL Server` applications across healthcare (**UnitedHealth Group / Amil**), nationwide retail (**Leroy Merlin**), and insurance (**Conecta**).
 
@@ -27,7 +27,7 @@
 | --- | --- |
 | **Backend & .NET** | `C#`, `.NET 8 / Core / Framework`, `ASP.NET Core`, `EF Core`, `Dapper`, `REST APIs`, `gRPC`, `Blazor`, `MAUI` |
 | **Architecture** | `CQRS`, `DDD`, `Microservices`, `Clean & Hexagonal Architecture`, `Event-Driven Systems`, `SAGA Pattern` |
-| **Cloud & DevOps** | `Microsoft Azure` (`App Service`, `Functions`, `Service Bus`, `Key Vault`, `Entra ID`), `Azure DevOps`, `Docker`, `Kubernetes`, `CI/CD` |
+| **Cloud & DevOps** | `AWS` (`SNS`, `SQS`, `RDS`, `CDK`), `Microsoft Azure` (`App Service`, `Functions`, `Service Bus`, `Bicep`, `Key Vault`, `Entra ID`), `Azure DevOps`, `Docker`, `Kubernetes`, `CI/CD` |
 | **Data & Messaging** | `SQL Server` (`T-SQL`, schema & index tuning), `PostgreSQL`, `RabbitMQ`, `OpenTelemetry` |
 | **Frontend & Testing** | `Angular`, `TypeScript`, `Blazor`, `xUnit`, contract & integration test harnesses |
 | **AI-Assisted Engineering** | `Claude Code`, `OpenAI Codex`, `GitHub Copilot`, `MCP` *(agentic refactoring, verification & review workflows)* |
