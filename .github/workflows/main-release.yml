@@ -28,4 +28,4 @@ jobs:
         with:
           globs: |
             **/*.md
-            !.claude/**
+            !.agents/**
