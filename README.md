@@ -43,7 +43,7 @@
 | **[itaverso](https://github.com/jonathanperis/itaverso)** | Illustrated live isometric map of Itanhaém (2,332 tiles on Cloudflare R2) backed by an Axum/Tokio binary WebSocket server streaming live aircraft, AIS ships, weather, and tides. | `Rust` `Bevy/WASM` `Axum` | [Live](https://jonathanperis.dev/itaverso/) · [Repo](https://github.com/jonathanperis/itaverso) |
 | **[super-mango-whimsy](https://github.com/jonathanperis/super-mango-whimsy)** | Playable 5-phase 3D miniature clay diorama platformer built with Three.js WebGL2, pure-TS 2.5D physics, Blender 5.3 GLBs, PBR textures, and Bun. | `Three.js` `TypeScript` `Blender` | [Play](https://jonathanperis.dev/super-mango-whimsy/) · [Repo](https://github.com/jonathanperis/super-mango-whimsy) |
 
-Additional interactive C11/raylib & WebAssembly labs — **[solar-system-simulator](https://jonathanperis.dev/solar-system-simulator/)** and **[super-mango-editor](https://jonathanperis.dev/super-mango-editor/)** — are live at **[jonathanperis.dev](https://jonathanperis.dev/)**.
+Additional interactive C11/raylib & WebAssembly labs — **solar-system-simulator** ([demo](https://jonathanperis.dev/solar-system-simulator/) · [repo](https://github.com/jonathanperis/solar-system-simulator)) and **super-mango-editor** ([demo](https://jonathanperis.dev/super-mango-editor/) · [repo](https://github.com/jonathanperis/super-mango-editor)) — are live at **[jonathanperis.dev](https://jonathanperis.dev/)**.
 
 ---
 
