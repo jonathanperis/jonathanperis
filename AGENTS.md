@@ -15,7 +15,7 @@ This is a **special GitHub repository** — its README.md is rendered as the pro
 ```
 jonathanperis/
 ├── README.md                   # Profile README (terminal aesthetic)
-├── LICENSE                     # MIT License
+├── LICENSE                     # All Rights Reserved
 ├── .editorconfig               # UTF-8, LF, 4-space indent
 ├── .gitignore                  # .DS_Store only
 ├── .github/
@@ -88,12 +88,11 @@ The `.github` organization repo (`jonathanperis/.github`) already provides:
 
 ## README Badges & Links
 
-The README must include these three badges (top of file, before the quote block):
+The README must include these two badges (top of file, before the quote block):
 
 ```markdown
 [![Main Release](https://github.com/jonathanperis/jonathanperis/actions/workflows/main-release.yml/badge.svg)](...)
 [![CodeQL](https://github.com/jonathanperis/jonathanperis/actions/workflows/codeql.yml/badge.svg)](...)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ```
 
 The README must include these bold links (before the snake animation):
